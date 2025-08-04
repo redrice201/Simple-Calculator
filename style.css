@@ -1,0 +1,64 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.body {
+  width: 25vw;
+  padding: 20px;
+  height: 50vh;
+  background-color: rgb(197, 190, 190);
+  border-radius: 10px;
+  box-shadow: 0 10px 9px 0px;
+}
+div input {
+  width: 95%;
+  border: none;
+  padding: 12px 5px;
+  margin: 10px 0;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  background-color: white;
+  text-align: Center;
+  box-shadow: 0px 4px 7px 2px;
+}
+
+.iterations {
+  background-color: rgb(39, 164, 150);
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+button {
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  background-color: rgb(0, 0, 0);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 3px 0px 1px #a09292;
+  animation-duration: 0.3s;
+}
+button:active {
+  background-color: rgb(96, 96, 96);
+
+  animation-duration: 0.3s;
+
+  box-shadow: 0 0px 0px 0px #a09292;
+}
+.mid {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.equal {
+  background-color: gray;
+}
